@@ -1,0 +1,1 @@
+print("Text pipeline training script")

@@ -1,0 +1,1 @@
+print("Fusion pipeline testing script")

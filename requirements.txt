@@ -1,0 +1,11 @@
+torch
+torchaudio
+transformers
+librosa
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+tqdm
+jupyter
